@@ -1,5 +1,5 @@
-# PickleProxy
-PickleProxy is an encrypted proxy for browser javascript.
+# ProxyPickle
+ProxyPickle is an encrypted proxy for browser javascript.
 It allows you to make requests that bypass CORS without compromising security by running SSL/TLS inside webassembly to proxy TCP connections.
 
 It also has a Wisp library implementation for Rust and a performant Wisp server built in Rust.
